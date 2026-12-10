@@ -54,9 +54,7 @@ An internet connection may be required for externally loaded libraries.
 
 Your website will be published at:
 
-`https://YOUR-USERNAME.github.io/scifi-calc/`
-
-Replace `YOUR-USERNAME` with your GitHub username.
+https://btechshubh2025.github.io/scifi-calc/
 
 ## 🧮 How to Use
 
